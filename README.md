@@ -9,6 +9,7 @@ No hype. No vaporware. Every tool on this list has been evaluated for real-world
 ## Contents
 
 - [Code Assistants & Agents](#code-assistants--agents)
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
 - [Animation & Visual](#animation--visual)
 - [JSON & Data Tooling](#json--data-tooling)
 - [Documentation & Knowledge](#documentation--knowledge)

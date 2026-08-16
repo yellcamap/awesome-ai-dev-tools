@@ -103,6 +103,7 @@ AI-powered testing and code quality tools.
 
 | Tool | Description | Type | Stars |
 |------|-------------|------|-------|
+| [Agent QA](https://github.com/vostride/agent-qa) | AI agent for natural-language web and mobile regression testing with persistent test memory | CLI + MCP | 800+ |
 | [Playwright](https://github.com/microsoft/playwright) | Reliable end-to-end testing for modern web apps | Framework | 68K+ |
 | [Vitest](https://github.com/vitest-dev/vitest) | Blazing fast unit test framework powered by Vite | Framework | 13K+ |
 | [Codium AI](https://www.codium.ai/) | AI-powered test generation | Extension | — |

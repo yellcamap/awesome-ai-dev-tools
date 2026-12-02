@@ -120,6 +120,7 @@ AI-enhanced infrastructure and deployment tools.
 | [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) | AI-powered Kubernetes troubleshooting | CLI | 6K+ |
 | [Coolify](https://github.com/coollabsio/coolify) | Self-hostable Heroku/Netlify/Vercel alternative | Platform | 35K+ |
 | [Dokploy](https://github.com/Dokploy/dokploy) | Open-source deployment platform | Platform | 12K+ |
+| [Sandscale](https://sandscale.dev) | Gives each coding agent (Claude Code, Codex, Cursor) its own Firecracker microVM | Platform | — |
 
 ## Design & UI
 
